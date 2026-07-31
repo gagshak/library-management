@@ -27,4 +27,8 @@ public class BookService {
     public List<Book> getBooksByAuthor(String author){
         return bookRepository.findByAuthor(author);
     }
+
+    public List<Book> getBookByAvailableCopies(int availableCopies){
+        return bookRepository.findByAvailableCopies(availableCopies);
+    }
 }

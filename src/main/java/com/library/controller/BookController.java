@@ -25,7 +25,7 @@ public class BookController {
         return bookService.getBookById(id);
     }
 
-    @PostMapping
+    @PostMapping()
     public Book addBook(@RequestBody Book book){
         return bookService.addBook(book);
     }
@@ -38,5 +38,10 @@ public class BookController {
     @GetMapping("/author/{author}")
     public List<Book> getBooksByAuthor(@PathVariable String author){
         return bookService.getBooksByAuthor(author);
+    }
+
+    @GetMapping("/ac/{availableCopies}")
+    public List<Book> getAvailableCopies(@PathVariable int availableCopies){
+        return bookService.getBookByAvailableCopies(availableCopies);
     }
 }

@@ -11,14 +11,16 @@ public class Book {
     private String author;
     private String genre;
     private int year;
+    private int availableCopies;
 
     public Book(){}
 
-    public Book(String title, String author, String genre, int year){
+    public Book(String title, String author, String genre, int year, int availableCopies){
         this.title = title;
         this.author = author;
         this.genre = genre;
         this.year = year;
+        this.availableCopies = availableCopies;
     }
 
     public Long getId(){return id;}
@@ -26,5 +28,11 @@ public class Book {
     public String getAuthor(){return author;}
     public String getGenre(){return genre;}
     public int getYear(){return year;}
+    public int getAvailableCopies(){return availableCopies;}
+
+    public void setAvailableCopies(int availableCopies){
+        this.availableCopies = availableCopies;
+    }
+
 
 }
